@@ -4,6 +4,7 @@
 -- Setup (run once): import production_clean.csv as table "production"
 -- (DB Browser: File > Import > Table from CSV file, comma, column names in first line)
 -- SIMULATED data: made-up numbers, used only to practise JOINs
+DROP TABLE IF EXISTS SIMULATED_downtime;
 CREATE TABLE SIMULATED_downtime (Stream TEXT, downtime_days REAL);
 INSERT INTO SIMULATED_downtime VALUES
 ('BONNY', 2.0), ('FORCADOS', 3.5), ('QUA IBOE', 1.0), ('ESCRAVOS', 4.0), ('BONGA', 0.5);
