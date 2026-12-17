@@ -12,7 +12,7 @@ How did Nigeria's crude oil output change month by month in 2026, and which expo
 - Condensate rose from 168.22 kbpd in January to 194.33 in November (+15.5%).
 
 ## Checks
-All monthly totals match the PDF totals within 0.02.
+Crude and condensate totals for January and November match the PDF totals within 0.02
 
 ## Limits
 - Data is provisional.
@@ -24,4 +24,5 @@ All monthly totals match the PDF totals within 0.02.
 - production_clean.csv: cleaned data from the NUPRC report (398 rows)
 - queries.sql: setup and 6 SQL queries (SQLite)
 - ModuleA_NUPRC.pbix: Power BI dashboard
+  
 Source: NUPRC. Data is provisional.
