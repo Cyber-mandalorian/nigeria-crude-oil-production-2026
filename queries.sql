@@ -1,7 +1,7 @@
 -- Module A: NUPRC crude oil and condensate production, Jan-Nov 2026 (provisional data)
 -- Source: NUPRC. SIMULATED_downtime is made-up data, labelled as SIMULATED.
 
--- Setup (run once): import production_clean.csv as table "production"
+-- Setup (run once): import production.csv as table "production"
 -- (DB Browser: File > Import > Table from CSV file, comma, column names in first line)
 -- SIMULATED data: made-up numbers, used only to practise JOINs
 DROP TABLE IF EXISTS SIMULATED_downtime;
