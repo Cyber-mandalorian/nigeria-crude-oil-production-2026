@@ -24,5 +24,6 @@ Crude and condensate totals for January and November match the PDF totals within
 - production.csv: cleaned data from the NUPRC report (398 rows)
 - queries.sql: setup and 6 SQL queries (SQLite)
 - ModuleA_NUPRC.pbix: Power BI dashboard
+- ModuleA_production_analysis.xlsx: Excel workbook with pivot table, SUMIFS, XLOOKUP and dashboard.
   
 Source: NUPRC. Data is provisional.
